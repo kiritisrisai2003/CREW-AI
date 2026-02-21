@@ -1,0 +1,71 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.log
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+env/
+.env/
+ENV/
+
+# =========================
+# Environment Variables & Secrets
+# =========================
+.env
+.env.*
+.aws/
+credentials.json
+*.pem
+*.key
+
+# =========================
+# Vector Databases
+# =========================
+faiss_index/
+*.faiss
+*.index
+
+# =========================
+# Chroma DB
+# =========================
+chroma/
+chromadb/
+*.chroma
+*.parquet
+*.sqlite3
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDEs & Editors
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary Files
+# =========================
+tmp/
+temp/
+*.tmp
